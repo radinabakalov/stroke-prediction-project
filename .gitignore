@@ -1,0 +1,10 @@
+# don't upload the raw data
+data/
+*.csv
+
+# mac junk file
+.DS_Store
+
+# jupyter checkpoints
+.ipynb_checkpoints/
+env/
